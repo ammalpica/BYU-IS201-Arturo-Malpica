@@ -1,0 +1,214 @@
+/* 
+Brigham Young University
+Class: Introduction to Information System
+Professor: Laura Cutler Email: laura.cutler@byu.edu Phone: 801-422-5705 Office: 789 TNRB - Brigham Young University Hours :Mon, Wed 11:00 - 11:30 am Wed 2:00 - 3:00 pm
+Student: Arturo Malpica
+*/
+
+/* Body styles */
+body {
+    /* Base font and color settings */
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #222;
+
+    /* Remove browser default margins */
+    margin: 0;
+
+    /* Background color and simple texture image */
+    background-color: #f0f4ff;
+    background-image: url("https://www.transparenttextures.com/patterns/asfalt-dark.png");
+    background-repeat: repeat;
+}
+
+/* Main page heading */
+h1 {
+    font-size: 36px;
+    color: white;
+    text-align: center;
+}
+
+/* Subheadings */
+h2 {
+    color: navy;
+    text-decoration: underline;
+    font-style: italic;
+    font-weight: bold;
+}
+
+/* Paragraph text */
+p {
+    font-size: 18px;
+}
+
+/* Legacy Layout Styles (Left / Main / Right)
+Used on your Dino / Content layout        */
+
+/* Header container (can sit above the layout boxes) */
+.header {
+    z-index: 10;          /* ensures header can sit above other elements */
+}
+
+/* Common box styling for panels */
+.common {
+    background-color: aliceblue;
+    border: 2px solid white;
+    /* position is handled per box (.leftactuallyright, .main, .right) */
+}
+
+/* Left box (actually right in your joke name) */
+.leftactuallyright {
+    position: absolute;   /* positioned relative to the page */
+    top: 115px;
+    left: 15px;
+    width: 100px;         /* added px unit */
+    bottom: 40px;
+}
+
+/* Main content box in the center */
+.main {
+    position: absolute;   /* positioned relative to the page */
+    top: 115px;
+    left: 130px;
+    right: 140px;
+    bottom: 40px;
+}
+
+/* Right box */
+.right {
+    position: absolute;   /* positioned relative to the page */
+    top: 115px;
+    right: 25px;
+    width: 100px;         /* added px unit */
+    height: 100px;        /* added px unit */
+}
+
+/* Footer bar (generic class, used with .common.footer below) */
+.footer {
+    /* We’ll control position & colors in .common.footer below. */
+}
+
+/* ========================================= */
+/* Header & Footer (Box Model Demonstration) */
+/* Used on your Resume layout                */
+/* ========================================= */
+
+.common.header,
+.common.footer {
+    background-color: #1f3c88;
+    color: white;
+    text-align: center;
+
+    padding: 20px;                    /* padding (box model) */
+    border-bottom: 4px solid #162960; /* border example */
+    margin-bottom: 20px;              /* margin (box model) */
+}
+
+/* Footer styling (shared footer for pages) */
+.common.footer {
+    border-top: 4px solid #162960;
+    border-bottom: none;
+    margin-top: 40px;
+
+    /* Fixing bottom bar style; keep it simple and valid */
+    position: fixed;      /* keeps footer at bottom of viewport */
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+/* Name in header */
+.name-title {
+    margin: 0;
+}
+
+/* Subtitle in header */
+.tagline {
+    font-style: italic;
+    font-size: 0.9em;
+}
+
+/* Navigation Bar (Tabs)                     */
+
+.main-nav {
+    background-color: #333;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Using inline-block + text-decoration */
+.nav-link {
+    display: inline-block;            /* demonstrates inline-block */
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;            /* removing underline */
+    font-weight: bold;
+}
+
+.nav-link:hover {
+    text-decoration: underline;       /* text-decoration example */
+}
+
+/* Resume Sections                           */
+
+.content-section {
+    padding: 20px;                    /* padding example */
+    margin: 0 10% 20px 10%;           /* margin example */
+    background-color: white;
+    border: 1px solid #ddd;           /* border example */
+}
+
+/* Underline section headings in resume */
+.resume-section h2 {
+    text-decoration: underline;       /* text-decoration */
+}
+
+/* Resume item layout */
+.resume-item {
+    margin-bottom: 20px;
+}
+
+/* Meta info under job / school titles */
+.resume-meta {
+    font-style: italic;
+    font-size: 0.95em;
+    overflow: auto;                   /* keeps float inside container */
+}
+
+/* Right-aligned dates */
+.resume-dates {
+    float: right;
+    font-weight: bold;
+}
+
+/* Positioning Example (Badge)               */
+
+/* Section that contains the badge */
+.dino-section {
+    position: relative;               /* containing block for absolute element */
+}
+
+/* Absolutely positioned badge + z-index */
+.badge {
+    position: absolute;               /* position example */
+    top: 10px;                        /* top offset */
+    right: 10px;                      /* right offset */
+    background-color: orange;
+    color: black;
+    padding: 5px 10px;
+    font-weight: bold;
+    border-radius: 4px;
+    z-index: 10;                      /* z-index example */
+}
+
+/* Back to Top Link                          */
+
+.back-to-top {
+    color: #ffeb3b;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.back-to-top:hover {
+    text-decoration: underline;
+}

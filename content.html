@@ -1,0 +1,96 @@
+/* 
+Brigham Young University
+Class: Introduction to Information System
+Professor: Laura Cutler Email: laura.cutler@byu.edu Phone: 801-422-5705 Office: 789 TNRB - Brigham Young University Hours :Mon, Wed 11:00 - 11:30 am Wed 2:00 - 3:00 pm
+Student: Arturo Malpica
+*/
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dino Gallery - Arturo Malpica</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body id="top">
+
+    <!-- ============================= -->
+    <!-- HEADER                        -->
+    <!-- ============================= -->
+    <header class="common header">
+        <h1 class="name-title">Dinosaur Gallery</h1>
+        <p class="tagline">A Simple Visual Page for WebDev Positioning</p>
+    </header>
+
+    <!-- ============================= -->
+    <!-- MAIN NAVIGATION               -->
+    <!-- ============================= -->
+    <nav class="main-nav">
+        <a href="resume.html" class="nav-link">My Resume</a>
+        <a href="index.html" class="nav-link">Dino Home</a>
+
+        <a href="#section1" class="nav-link">Gallery Top</a>
+        <a href="#section2" class="nav-link">More Dinos</a>
+    </nav>
+
+    <!-- ============================= -->
+    <!-- INTRO / PROFILE IMAGE         -->
+    <!-- ============================= -->
+    <section class="content-section">
+        <h2>Gallery Introduction</h2>
+        <!-- Intro image from /images/BYU03.jpg -->
+        <img src="images/BYU03.jpg" alt="Intro Gallery Image" class="section-image">
+        <p>This image was added from the /images folder for WebDev demonstration.</p>
+    </section>
+
+    <!-- ============================= -->
+    <!-- IMAGE SECTION 1               -->
+    <!-- ============================= -->
+    <section id="section1" class="content-section dino-section">
+        <h2>Gallery Section 1</h2>
+        <div class="badge">New</div>
+
+        <!-- Gallery images BYU04 & BYU05 -->
+        <img src="images/BYU04.jpg" alt="Gallery Image 1" class="dino-image">
+        <img src="images/BYU05.jpg" alt="Gallery Image 2" class="dino-image">
+    </section>
+
+    <!-- ============================= -->
+    <!-- IMAGE SECTION 2               -->
+    <!-- ============================= -->
+    <section id="section2" class="content-section">
+        <h2>More Gallery Images</h2>
+
+        <p>
+            Dinosaurs came in all shapes and sizes. Here are more examples
+            of amazing prehistoric creatures.
+        </p>
+
+        <!-- Additional gallery images BYU06–BYU09 -->
+        <img src="images/BYU06.jpg" alt="Gallery Image 3" class="dino-image">
+        <img src="images/BYU07.jpg" alt="Gallery Image 4" class="dino-image">
+        <img src="images/BYU08.jpg" alt="Gallery Image 5" class="dino-image">
+        <img src="images/BYU09.jpg" alt="Gallery Image 6" class="dino-image">
+
+        <ul>
+            <li>Velociraptor</li>
+            <li>Spinosaurus</li>
+            <li>Ankylosaurus</li>
+        </ul>
+    </section>
+
+    <!-- ============================= -->
+    <!-- FOOTER NAVIGATION             -->
+    <!-- ============================= -->
+    <footer class="common footer">
+        <div class="footer-nav">
+            <a href="index.html" class="nav-link">⬅ Back to Dino Home</a>
+            <a href="#top" class="back-to-top">⬆ Back to Top</a>
+            <a href="resume.html" class="nav-link">Go to Resume ➡</a>
+        </div>
+    </footer>
+
+</body>
+</html>
